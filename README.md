@@ -1,2 +1,2 @@
-# Hisabee_testcase
-manual testing of Registration and login features of hisabee app
+# Hishabee_testcase
+manual testing of Registration and login features of hishabee app
